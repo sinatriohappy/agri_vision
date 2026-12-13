@@ -7,6 +7,7 @@
 ![Flask](https://img.shields.io/badge/Flask-3.1-18181B?style=flat-square&logo=flask&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-UI-18181B?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Validation Accuracy](https://img.shields.io/badge/Val_Accuracy-95.36%25-16A34A?style=flat-square)
+![License: MIT](https://img.shields.io/badge/License-MIT-18181B?style=flat-square)
 
 ---
 
@@ -116,6 +117,19 @@ python app.py
 ```
 
 Open `http://127.0.0.1:5000` in your browser.
+
+### Or Run with Docker
+
+```bash
+docker build -t agri-vision .
+docker run -p 5000:5000 agri-vision
+```
+
+### Running Tests
+
+```bash
+pytest -v tests/test_app.py
+```
 
 ### 3. Retraining the Model *(Optional)*
 
